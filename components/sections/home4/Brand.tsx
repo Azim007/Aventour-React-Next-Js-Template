@@ -1,0 +1,108 @@
+'use client'
+import Image from "next/image";
+
+import { Autoplay, Navigation, Pagination } from "swiper/modules"
+import { Swiper, SwiperSlide } from "swiper/react"
+
+const swiperOptions = {
+    modules: [Autoplay, Pagination, Navigation],
+    slidesPerView: 1,
+    spaceBetween: 30,
+    autoplay: {
+        delay: 5000,
+        disableOnInteraction: false,
+    },
+    loop: true,
+
+    breakpoints: {
+        320: {
+            slidesPerView: 1,
+            spaceBetween: 30,
+        },
+        575: {
+            slidesPerView: 2,
+            spaceBetween: 30,
+        },
+        767: {
+            slidesPerView: 3,
+            spaceBetween: 30,
+        },
+        991: {
+            slidesPerView: 4,
+            spaceBetween: 30,
+        },
+        1400: {
+            slidesPerView: 6,
+            spaceBetween: 30,
+        },
+        1920: {
+            slidesPerView: 8,
+            spaceBetween: 30,
+        },
+    }
+}
+
+export default function Brand_Section() {
+
+  return (
+    <>
+        <section className="brand-section centred pt_110 pb_0">
+            <div className="outer-container">
+                <div className="title-text">
+                    <h3>Travel Made Better Together</h3>
+                </div>
+                <Swiper {...swiperOptions} className="brand-carousel">
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-1.png" alt="Image" width={119} height={80} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-2.png" alt="Image" width={134} height={80} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-3.png" alt="Image" width={122} height={80} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-4.png" alt="Image" width={129} height={70} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-5.png" alt="Image" width={98} height={83} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-6.png" alt="Image" width={130} height={82} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-7.png" alt="Image" width={165} height={175} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-8.png" alt="Image" width={137} height={87} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-1.png" alt="Image" width={119} height={80} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-2.png" alt="Image" width={134} height={80} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-3.png" alt="Image" width={122} height={80} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-4.png" alt="Image" width={129} height={70} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-5.png" alt="Image" width={98} height={83} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-6.png" alt="Image" width={130} height={82} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-7.png" alt="Image" width={165} height={175} priority /></figure>
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <figure className="clients-image"><Image src="/assets/images/clients/clients-8.png" alt="Image" width={137} height={87} priority /></figure>
+                    </SwiperSlide>
+                </Swiper>
+            </div>
+        </section>
+    </>
+  )
+}
